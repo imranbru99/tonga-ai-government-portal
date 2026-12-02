@@ -1,0 +1,507 @@
+{
+  "name": "Tonga",
+  "slug": "tonga",
+  "iso2": "TO",
+  "accent": "#C10000",
+  "capital": "Nukuʻalofa",
+  "officialName": "Kingdom of Tonga",
+  "tagline": "Nukuʻalofa under King Tupou VI and the prime minister",
+  "population": "≈108,000",
+  "departmentsOnline": 8,
+  "languages": [
+    "Tongan",
+    "English"
+  ],
+  "heroVariant": "minimal",
+  "valueProps": [
+    "Follows the Nukuʻalofa cabinet under Lord Fakafānua",
+    "Uses island groups, districts and villages",
+    "Separates fisheries from agriculture"
+  ],
+  "priorityServices": [
+    "health",
+    "education",
+    "finance",
+    "justice",
+    "agriculture",
+    "fisheries"
+  ],
+  "nationalFocus": "Vaiola Hospital referrals, school certificates, and fisheries licences issued from Nukuʻalofa.",
+  "geo": {
+    "levels": [
+      "Island group",
+      "District",
+      "Village"
+    ],
+    "regions": [
+      {
+        "name": "Tongatapu",
+        "districts": [
+          {
+            "name": "Kolofoʻou",
+            "areas": [
+              "Nukuʻalofa"
+            ]
+          },
+          {
+            "name": "Vaini",
+            "areas": [
+              "Vaini"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Vavaʻu",
+        "districts": [
+          {
+            "name": "Neiafu",
+            "areas": [
+              "Neiafu"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Haʻapai",
+        "districts": [
+          {
+            "name": "Pangai",
+            "areas": [
+              "Pangai"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "ʻEua",
+        "districts": [
+          {
+            "name": "ʻOhonua",
+            "areas": [
+              "ʻOhonua"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Niuas",
+        "districts": [
+          {
+            "name": "Hihifo",
+            "areas": [
+              "Niuatoputapu"
+            ]
+          },
+          {
+            "name": "Niuafoʻou",
+            "areas": [
+              "Niuafoʻou"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Constitutional monarchy. The King is head of state. The Legislative Assembly elects the prime minister, who must keep the assembly's confidence.",
+  "executive": "Checked 2 December 2026: King Tupou VI is head of state. Fatafehi Fakafānua, 8th Lord Fakafānua, has been prime minister since 18 December 2025, elected by the Legislative Assembly after the 2025 general election.",
+  "repoDescription": "Citizen desk for Tonga following the Nukuʻalofa cabinet under Prime Minister Lord Fakafānua and King Tupou VI, including health, education and fisheries. By Imran Ahmed (imrandev.bd).",
+  "sources": [
+    "https://www.gov.to/",
+    "https://www.parliament.gov.to/"
+  ],
+  "ministries": [
+    {
+      "slug": "health",
+      "name": "Ministry of Health",
+      "icon": "HeartPulse",
+      "description": "The health ministry runs Vaiola Hospital and the outer-island clinics and public-health programmes.",
+      "services": [
+        {
+          "name": "Vaiola Hospital referral",
+          "description": "Vaiola Hospital referral is handled by Ministry of Health for a resident of Tonga."
+        },
+        {
+          "name": "Outer-island clinic record",
+          "description": "Outer-island clinic record is handled by Ministry of Health for a resident of Tonga."
+        },
+        {
+          "name": "Public-health notice",
+          "description": "Public-health notice is handled by Ministry of Health for a resident of Tonga."
+        }
+      ],
+      "commonIssues": [
+        "Vaiola Hospital referral does not show the applicant in Tonga",
+        "Outer-island clinic record was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Health record"
+      ],
+      "documentTips": [
+        "Start Vaiola Hospital referral only after the identity document matches the spelling held by Ministry of Health.",
+        "Keep the receipt for Outer-island clinic record; local counters in Tonga ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Vaiola Hospital referral",
+          "steps": [
+            {
+              "title": "Confirm Vaiola Hospital referral",
+              "body": "Check that Ministry of Health is the body that accepts Vaiola Hospital referral for a resident of Tonga, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Vaiola Hospital referral. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Vaiola Hospital referral and save the reference number. Use it if you later ask about Public-health notice."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "education",
+      "name": "Ministry of Education and Training",
+      "icon": "GraduationCap",
+      "description": "Education and training cover schools, the secondary examination and teacher placement.",
+      "services": [
+        {
+          "name": "Secondary examination",
+          "description": "Secondary examination is handled by Ministry of Education and Training for a resident of Tonga."
+        },
+        {
+          "name": "School certificate",
+          "description": "School certificate is handled by Ministry of Education and Training for a resident of Tonga."
+        },
+        {
+          "name": "Teacher placement",
+          "description": "Teacher placement is handled by Ministry of Education and Training for a resident of Tonga."
+        }
+      ],
+      "commonIssues": [
+        "Secondary examination does not show the applicant in Tonga",
+        "School certificate was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Education and Training record"
+      ],
+      "documentTips": [
+        "Start Secondary examination only after the identity document matches the spelling held by Ministry of Education and Training.",
+        "Keep the receipt for School certificate; local counters in Tonga ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Secondary examination",
+          "steps": [
+            {
+              "title": "Confirm Secondary examination",
+              "body": "Check that Ministry of Education and Training is the body that accepts Secondary examination for a resident of Tonga, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Secondary examination. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Secondary examination and save the reference number. Use it if you later ask about Teacher placement."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "finance",
+      "name": "Ministry of Finance",
+      "icon": "Banknote",
+      "description": "Finance covers the budget, customs and inland revenue. Official guidance names the programme, the office that accepts it, and the document that must match the civil register.",
+      "services": [
+        {
+          "name": "Inland revenue filing",
+          "description": "Inland revenue filing is handled by Ministry of Finance for a resident of Tonga."
+        },
+        {
+          "name": "Customs declaration",
+          "description": "Customs declaration is handled by Ministry of Finance for a resident of Tonga."
+        },
+        {
+          "name": "Treasury payment",
+          "description": "Treasury payment is handled by Ministry of Finance for a resident of Tonga."
+        }
+      ],
+      "commonIssues": [
+        "Inland revenue filing does not show the applicant in Tonga",
+        "Customs declaration was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Finance record"
+      ],
+      "documentTips": [
+        "Start Inland revenue filing only after the identity document matches the spelling held by Ministry of Finance.",
+        "Keep the receipt for Customs declaration; local counters in Tonga ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Inland revenue filing",
+          "steps": [
+            {
+              "title": "Confirm Inland revenue filing",
+              "body": "Check that Ministry of Finance is the body that accepts Inland revenue filing for a resident of Tonga, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Inland revenue filing. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Inland revenue filing and save the reference number. Use it if you later ask about Treasury payment."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "justice",
+      "name": "Ministry of Justice",
+      "icon": "Scale",
+      "description": "Justice covers the courts, the registrar and criminal records. Official guidance names the programme, the office that accepts it, and the document that must match the civil register.",
+      "services": [
+        {
+          "name": "Court listing",
+          "description": "Court listing is handled by Ministry of Justice for a resident of Tonga."
+        },
+        {
+          "name": "Registrar filing",
+          "description": "Registrar filing is handled by Ministry of Justice for a resident of Tonga."
+        },
+        {
+          "name": "Criminal record extract",
+          "description": "Criminal record extract is handled by Ministry of Justice for a resident of Tonga."
+        }
+      ],
+      "commonIssues": [
+        "Court listing does not show the applicant in Tonga",
+        "Registrar filing was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Justice record"
+      ],
+      "documentTips": [
+        "Start Court listing only after the identity document matches the spelling held by Ministry of Justice.",
+        "Keep the receipt for Registrar filing; local counters in Tonga ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Court listing",
+          "steps": [
+            {
+              "title": "Confirm Court listing",
+              "body": "Check that Ministry of Justice is the body that accepts Court listing for a resident of Tonga, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Court listing. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Court listing and save the reference number. Use it if you later ask about Criminal record extract."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "agriculture",
+      "name": "Ministry of Agriculture, Food and Forests",
+      "icon": "Wheat",
+      "description": "Agriculture, food and forests cover crops, livestock and forestry on the islands.",
+      "services": [
+        {
+          "name": "Crop support",
+          "description": "Crop support is handled by Ministry of Agriculture, Food and Forests for a resident of Tonga."
+        },
+        {
+          "name": "Livestock certificate",
+          "description": "Livestock certificate is handled by Ministry of Agriculture, Food and Forests for a resident of Tonga."
+        },
+        {
+          "name": "Forestry permit",
+          "description": "Forestry permit is handled by Ministry of Agriculture, Food and Forests for a resident of Tonga."
+        }
+      ],
+      "commonIssues": [
+        "Crop support does not show the applicant in Tonga",
+        "Livestock certificate was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Agriculture, Food and Forests record"
+      ],
+      "documentTips": [
+        "Start Crop support only after the identity document matches the spelling held by Ministry of Agriculture, Food and Forests.",
+        "Keep the receipt for Livestock certificate; local counters in Tonga ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Crop support",
+          "steps": [
+            {
+              "title": "Confirm Crop support",
+              "body": "Check that Ministry of Agriculture, Food and Forests is the body that accepts Crop support for a resident of Tonga, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Crop support. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Crop support and save the reference number. Use it if you later ask about Forestry permit."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "fisheries",
+      "name": "Ministry of Fisheries",
+      "icon": "Fish",
+      "description": "Fisheries is its own ministry, covering licences for coastal and offshore fishing.",
+      "services": [
+        {
+          "name": "Fishing licence",
+          "description": "Fishing licence is handled by Ministry of Fisheries for a resident of Tonga."
+        },
+        {
+          "name": "Export certificate for fish",
+          "description": "Export certificate for fish is handled by Ministry of Fisheries for a resident of Tonga."
+        },
+        {
+          "name": "Special management area notice",
+          "description": "Special management area notice is handled by Ministry of Fisheries for a resident of Tonga."
+        }
+      ],
+      "commonIssues": [
+        "Fishing licence does not show the applicant in Tonga",
+        "Export certificate for fish was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Fisheries record"
+      ],
+      "documentTips": [
+        "Start Fishing licence only after the identity document matches the spelling held by Ministry of Fisheries.",
+        "Keep the receipt for Export certificate for fish; local counters in Tonga ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Fishing licence",
+          "steps": [
+            {
+              "title": "Confirm Fishing licence",
+              "body": "Check that Ministry of Fisheries is the body that accepts Fishing licence for a resident of Tonga, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Fishing licence. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Fishing licence and save the reference number. Use it if you later ask about Special management area notice."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "infrastructure",
+      "name": "Ministry of Infrastructure",
+      "icon": "Bus",
+      "description": "Infrastructure covers roads, ports and government buildings, including cyclone repairs.",
+      "services": [
+        {
+          "name": "Road works notice",
+          "description": "Road works notice is handled by Ministry of Infrastructure for a resident of Tonga."
+        },
+        {
+          "name": "Port clearance",
+          "description": "Port clearance is handled by Ministry of Infrastructure for a resident of Tonga."
+        },
+        {
+          "name": "Building permit",
+          "description": "Building permit is handled by Ministry of Infrastructure for a resident of Tonga."
+        }
+      ],
+      "commonIssues": [
+        "Road works notice does not show the applicant in Tonga",
+        "Port clearance was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Infrastructure record"
+      ],
+      "documentTips": [
+        "Start Road works notice only after the identity document matches the spelling held by Ministry of Infrastructure.",
+        "Keep the receipt for Port clearance; local counters in Tonga ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Road works notice",
+          "steps": [
+            {
+              "title": "Confirm Road works notice",
+              "body": "Check that Ministry of Infrastructure is the body that accepts Road works notice for a resident of Tonga, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Road works notice. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Road works notice and save the reference number. Use it if you later ask about Building permit."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "internal",
+      "name": "Ministry of Internal Affairs",
+      "icon": "Users",
+      "description": "Internal affairs covers district and town officers, sports and some community grants.",
+      "services": [
+        {
+          "name": "District officer enquiry",
+          "description": "District officer enquiry is handled by Ministry of Internal Affairs for a resident of Tonga."
+        },
+        {
+          "name": "Community grant",
+          "description": "Community grant is handled by Ministry of Internal Affairs for a resident of Tonga."
+        },
+        {
+          "name": "Town officer record",
+          "description": "Town officer record is handled by Ministry of Internal Affairs for a resident of Tonga."
+        }
+      ],
+      "commonIssues": [
+        "District officer enquiry does not show the applicant in Tonga",
+        "Community grant was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Internal Affairs record"
+      ],
+      "documentTips": [
+        "Start District officer enquiry only after the identity document matches the spelling held by Ministry of Internal Affairs.",
+        "Keep the receipt for Community grant; local counters in Tonga ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File District officer enquiry",
+          "steps": [
+            {
+              "title": "Confirm District officer enquiry",
+              "body": "Check that Ministry of Internal Affairs is the body that accepts District officer enquiry for a resident of Tonga, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for District officer enquiry. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit District officer enquiry and save the reference number. Use it if you later ask about Town officer record."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
